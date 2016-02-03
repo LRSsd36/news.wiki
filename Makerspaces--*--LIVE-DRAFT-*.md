@@ -1,3 +1,5 @@
+# THIS IS A DRAFT COPY
+
 ## What is a makerspace?
 
 A makerspace is by definition a space to create content through various resources in the spirit of hack, craft, grow, engineer, design and more.  Makerspaces run on people who want to innovate, create and tinker.  These makers may use computers, 3-D printers, audio and visual, traditional arts and crafts materials, ecologic material, what-have-you. In a world of learning that has explosive growth in the areas of tech and resources constraining our opportunities with a 'what we can make' with it attitude is a limit we like.
