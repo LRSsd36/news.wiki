@@ -5,9 +5,13 @@ Thank you.
 
 A makerspace is by definition a space to create content through various resources in the spirit of hack, craft, grow, engineer, design and more.  Makerspaces run on people who want to innovate, create and tinker.  These makers may use computers, 3-D printers, audio and visual, traditional arts and crafts materials, ecologic material, what-have-you. In a world of learning that has explosive growth in the areas of tech and resources constraining our opportunities with a 'what we can make' with it attitude is a limit we like.
 
+
+
 <iframe src="//www.slideshare.net/slideshow/embed_code/key/votZUqPca2JGSQ" width="595" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen> </iframe> <div style="margin-bottom:5px"> <strong> <a href="//www.slideshare.net/crosland_a/vanier-elementary-school-makerspace" title="Vanier Elementary School MakerSpace" target="_blank">Vanier Elementary School MakerSpace</a> </strong> from <strong><a href="//www.slideshare.net/crosland_a" target="_blank">crosland_a</a></strong> </div>
 
-As you can see a makerspace -- like a library -- really can be anything.  To make your makerspace really something you need a hook though.  A makerspace needs meaning from the site that founds it.  Local commitment is vital to foster the growth and ensure sustainability of the space.  What do you love?  
+
+
+As you can see a makerspace -- like a library --  can be anything.  To make your makerspace really something you need a hook though.  A makerspace needs meaning from the site that founds it.  Local commitment is vital to foster the growth and ensure sustainability of the space.  What do you love?  
 
 * Coding?  Is it a hackspace you're after?
 * Medialab sound like the a good fit? Do you have a story to tell?
