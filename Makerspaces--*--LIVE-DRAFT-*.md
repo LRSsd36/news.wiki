@@ -15,7 +15,7 @@ As you can see a makerspace -- like a library --  can be anything.  To make your
 * Coding?  Is it a hackspace you're after?
 * Medialab sound like the a good fit? Do you have a story to tell?
 * Genius hour thinking.  Maybe you need a little bit of everything
-* Digital literacy gold.  Should your makerspace be building a better web
+* Digital literacy gold.  Should your makerspace be building a better web.  Read/write web
 
 ## Getting started materials for Makerspace -- school edition
 
