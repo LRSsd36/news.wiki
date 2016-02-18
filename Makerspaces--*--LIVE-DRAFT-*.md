@@ -6,7 +6,6 @@ Thank you.
 A makerspace is by definition a space to create content through various resources in the spirit of hack, craft, grow, engineer, design and more.  Makerspaces run on people who want to innovate, create and tinker.  These makers may use computers, 3-D printers, audio and visual, traditional arts and crafts materials, ecologic material, what-have-you. In a world of learning that has explosive growth in the areas of tech and resources constraining our opportunities with a 'what we can make' with it attitude is a limit we like.
 
 
-
 <iframe src="//www.slideshare.net/slideshow/embed_code/key/votZUqPca2JGSQ" width="595" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen> </iframe> <div style="margin-bottom:5px"> <strong> <a href="//www.slideshare.net/crosland_a/vanier-elementary-school-makerspace" title="Vanier Elementary School MakerSpace" target="_blank">Vanier Elementary School MakerSpace</a> </strong> from <strong><a href="//www.slideshare.net/crosland_a" target="_blank">crosland_a</a></strong> </div>
 
 
@@ -24,9 +23,12 @@ In our District Learning Resources Services keeps a catalogue of resources in a 
 
 
 _**For Primary**_
-For Kindergarten, Grade 1, 2 3.  [Lee's Electronics]  (http://leeselectronic.com/) is the source for [SPARKFUN](https://youtu.be/0kjKyt7ktqY)  inventor's kits.  These kits include: SparkFun RedBoard/Arduino and Breadboard Holder/ SparkFun Inventor's Kit Guidebook/Translucent Red Bread Board/Carrying Case/16x2 White on Black LCD (with headers)/74HC595 Shift Register/2N2222 Transistors/1N4148 Diodes/DC Motor with Gear/ Small Servo/SPDT 5V Relay/TMP36 Temp Sensor/Flex Sensor/Softpot/6'SparkFun USB Cable/Jumper Wires/ Photocell/Tri-Color LED/Red and Yellow LEDs/10K Trimpot/Piezo Buzzer/Big 12mm Buttons/330 and 10K Resistors/Screwdriver Documentation from Sparkfun: SIK Guide/SIK Code Library/Dimensional Drawing (Carrying Case)/SIK V3 Wish List/Product Video.  These cost about $120
+For Kindergarten, Grade 1, 2 3.  [Lee's Electronics]  (http://leeselectronic.com/) is the source for [SPARKFUN](https://youtu.be/0kjKyt7ktqY)  inventor's kits.  
 
-To augment the tech in a makerspace how about some books like: Invent to Learn, It's not a box, Tinkering: kids learn by making stuff.
+These kits include: SparkFun RedBoard/Arduino and Breadboard Holder/ SparkFun Inventor's Kit Guidebook/Translucent Red Bread Board/Carrying Case/16x2 White on Black LCD (with headers)/74HC595 Shift Register/2N2222 Transistors/1N4148 Diodes/DC Motor with Gear/ Small Servo/SPDT 5V Relay/TMP36 Temp Sensor/Flex Sensor/Softpot/6'SparkFun USB Cable/Jumper Wires/ Photocell/Tri-Color LED/Red and Yellow LEDs/10K Trimpot/Piezo Buzzer/Big 12mm Buttons/330 and 10K Resistors/Screwdriver Documentation from Sparkfun: SIK Guide/SIK Code Library/Dimensional Drawing (Carrying Case)/SIK V3 Wish List/Product Video.  These cost about $120
+
+To augment the tech in a makerspace how about some books like: 
+Invent to Learn, It's not a box, Tinkering: kids learn by making stuff.
 
 Top it all off with a good supply of lego, K'nex, Citbloc some miscellaneous building materials like straws and reusable cups and we really are keeping this whole learning thing together with string and some chewing gum.  I mean "why not?"
 
@@ -38,8 +40,10 @@ Surrey Schools also have had success with Squishy Circuits for group work and in
 People who like this, might also like Lego WeDo Robtics, erector set tools, and so on.
 
 _**Secondary**_
+
 And in the Grades 8 to 10 category this is what we tried to spark tinkering in our schools.
-7 Adruino Starter Kit					
+
+7 Arduino Starter Kit					
 2 Additional Arduino Interactive Components					
 8 Arduino Uno R3 Board (#10997)					
 Batteries (box of 12) 9V					
@@ -51,8 +55,11 @@ Digital Camera SD Card
 HDMI Cable (1 meter)					
 HDMI Cable (2 meter)					
 HDMI to VGA Adapter					
+
 Makey Makey					
+
 Raspberry Pi - Starter Kit (Model B- with NOOBS)					
+
 Wheel Set - Axel Pins (#AP400)					
 Wheel Set - Tread Wheels (#WT150)					
 Wheel Set #1 (#WH100 - 1")					
@@ -142,8 +149,7 @@ The 3d printer might seem to have a steep learning curve. We haven't yet fully g
 
 We could use a bit more tech support!
 
-
-Some teachers do attest that they are whizzing through more project than they expected.  They are finding the tech support we get from the printer vendor is good.  Thank you Tinkerine.  And for first line of troubleshooting they DIY what they can using the help pages or going to twitter.
+Some teachers do attest that they are whizzing through more project than they expected.  They are finding the tech support we get from the printer vendor is good.  Thank you [Tinkerine](http://tinkerine.com/).  And for first line of troubleshooting they DIY what they can using the help pages or going to twitter.
 
 Many of our schools are looking for a project exchange space like we might do via github or on youtube.
 
