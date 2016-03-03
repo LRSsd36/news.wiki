@@ -1,5 +1,4 @@
-# THIS IS A DRAFT COPY -- work with me on notes, our conversation and what this should be with a [GOOGLE DOC HERE](https://docs.google.com/document/d/1GsAzlwvVLUI1_hhl6G-6GC2RE9jqpcgvlrIy9WCmM8A/edit?usp=sharing)
-Thank you.
+# THIS IS A DRAFT COPY -- work with me on notes, our conversation and what this should be.  The Maker Movement is a handmade process.  Many hands make light work!  Thanks.
 
 ## What is a makerspace?
 
